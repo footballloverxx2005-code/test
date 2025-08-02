@@ -1,0 +1,34 @@
+{
+  "owner": {
+    "permissions": [
+      "chat.send",
+      "chat.name",
+      "chat.title"
+    ]
+  },
+  "default": {
+    "permissions": [
+      "chat.send"
+    ]
+  },
+  "mod": {
+    "permissions": [
+      "chat.send",
+      "chat.name",
+      "chat.title"
+    ]
+  },
+  "admin": {
+    "permissions": [
+      "chat.send",
+      "chat.name",
+      "chat.title"
+    ]
+  },
+  "vip": {
+    "permissions": [
+      "chat.send",
+      "chat.name"
+    ]
+  }
+}
